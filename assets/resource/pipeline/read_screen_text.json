@@ -1,0 +1,18 @@
+{
+    "ReadScreenText": {
+        "recognition": "Custom",
+        "custom_recognition": "read_screen_text",
+        "action": "Custom",
+        "custom_action": "report_screen_text"
+    },
+    "ReadScreenTextOCR": {
+        "recognition": "OCR",
+        "roi": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "order_by": "Vertical"
+    }
+}
